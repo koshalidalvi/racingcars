@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Racers</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+<header class="topbar"><div class="brand"><span class="brand-mark">NR</span><div><h1>NEON RACERS</h1><p>Pick your ride. Own the road.</p></div></div><div class="top-pill">ARCADE RACING <b>●</b></div></header>
+<section id="setup" class="setup-panel">
+ <div class="intro"><p class="eyebrow">READY, SET, RACE</p><h2>Make some<br><em>noise.</em></h2><p class="intro-copy">Choose your machine, pick your race mode and hit the asphalt. Nitro recharges every 10 seconds.</p><div class="feature-row"><span>⚡ Nitro boost</span><span>🏁 3 laps</span><span>🎮 Local multiplayer</span></div></div>
+ <div class="config"><h3>Race setup</h3><label class="field-label">GAME MODE</label>
+  <div class="mode-switch"><button class="mode active" data-mode="bot">1 PLAYER <small>vs BOT</small></button><button class="mode" data-mode="two">2 PLAYERS <small>LOCAL</small></button></div>
+  <div class="car-selectors">
+   <div class="car-picker"><div class="picker-head"><label class="field-label">PLAYER 1 · CAR</label><span id="p1-color" class="color-dot"></span></div><div class="car-preview" id="preview1"><div class="mini-car"></div></div><div class="select-row"><select id="type1"><option value="sport">Sports car</option><option value="super">Supercar</option><option value="muscle">Muscle car</option><option value="rally">Rally car</option></select><select id="model1"></select></div></div>
+   <div class="car-picker" id="picker2"><div class="picker-head"><label class="field-label">PLAYER 2 · CAR</label><span id="p2-color" class="color-dot"></span></div><div class="car-preview" id="preview2"><div class="mini-car"></div></div><div class="select-row"><select id="type2"><option value="sport">Sports car</option><option value="super">Supercar</option><option value="muscle">Muscle car</option><option value="rally">Rally car</option></select><select id="model2"></select></div></div>
+  </div>
+  <div class="controls-note"><b>CONTROLS</b><span>Player 1: A / D to steer · W to accelerate · S to brake · Shift for nitro</span><span id="p2-controls">Bot drives automatically</span></div>
+  <button id="start" class="start-btn">START YOUR ENGINES <span>↗</span></button>
+ </div>
+</section>
+<section id="game" class="game-panel hidden">
+ <div class="race-head"><div><p class="eyebrow">LIVE RACE</p><h2 id="race-title">NEON CIRCUIT</h2></div><div class="race-stats"><div><small>LAP</small><strong id="lap">1 / 3</strong></div><div><small>TIME</small><strong id="timer">00:00</strong></div><div><small>POSITION</small><strong id="position">1st</strong></div></div></div>
+ <div class="track-wrap"><canvas id="track" width="900" height="520"></canvas><div class="countdown" id="countdown">3</div><div class="finish-banner hidden" id="finish"></div></div>
+ <div class="hud" id="hud"></div>
+ <div class="game-actions"><p>Tip: Use nitro on the straights for the biggest speed burst.</p><button id="restart" class="secondary">RESTART RACE</button><button id="back" class="secondary">CHANGE CARS</button></div>
+</section>
+<footer>NEON RACERS <span>·</span> BUILT FOR THE LOVE OF SPEED</footer>
+</main><script src="game.js"></script>
+</body></html>
